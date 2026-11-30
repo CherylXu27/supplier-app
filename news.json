@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "generatedAt": "2026-11-29T06:54:14.087Z",
-  "generatedAtBeijing": "2026-11-29T14:54:14.087+08:00",
+  "generatedAt": "2026-11-30T07:40:21.334Z",
+  "generatedAtBeijing": "2026-11-30T15:40:21.334+08:00",
   "sources": [
     {
       "name": "国际电子商情",
@@ -11,9 +11,8 @@
     },
     {
       "name": "集微网",
-      "ok": false,
-      "count": 0,
-      "error": "fetch failed"
+      "ok": true,
+      "count": 24
     },
     {
       "name": "电子工程专辑",
@@ -46,33 +45,46 @@
   ],
   "chip": [
     {
-      "sourceName": "东方财富",
-      "title": "优必选发布全新一代人形机器人Walker S3",
-      "summary": "【优必选发布全新一代人形机器人Walker S3】优必选11月29日消息，优必选发布全新一代工业人形机器人Walker S3，实现智能、感知、本体工程能力的全面进化。",
-      "url": "https://finance.eastmoney.com/a/202611293942462444.html",
-      "publishedAt": "2026-11-29T06:43:00.000Z",
-      "source": "东方财富",
-      "tag": "chip",
-      "tagLabel": "芯片产业",
-      "kind": ""
-    },
-    {
-      "sourceName": "东方财富",
-      "title": "SK海力士员工前三季度人均绩效奖金计提5.02亿韩元，全年预计可达7.85亿韩元",
-      "summary": "【SK海力士员工前三季度人均绩效奖金计提5.02亿韩元，全年预计可达7.85亿韩元】11月29日消息，据报道，SK海力士员工今年第三季度人均计提绩效奖金约2.3亿韩元，前三季度累计达到5.02亿韩元。若公司全年营业利润达到证券机构预测的水平，员工全年人均绩效奖金预计约为7.85亿韩元。",
-      "url": "https://finance.eastmoney.com/a/202611293942455643.html",
-      "publishedAt": "2026-11-29T05:34:38.000Z",
-      "source": "东方财富",
+      "sourceName": "集微网",
+      "title": "利润表登顶、产能表告急！ADI交出“创纪录”财报",
+      "summary": "其全年营收达151.79亿美元。",
+      "url": "https://www.ijiwei.com/n/1147792",
+      "publishedAt": "2026-11-30T07:40:21.334Z",
+      "source": "集微网",
+      "timeApprox": true,
       "tag": "vendor",
       "tagLabel": "原厂",
       "kind": "vendor"
     },
     {
       "sourceName": "东方财富",
-      "title": "深入算力运营，数字政通与九章云极达成战略合作",
-      "summary": "【深入算力运营，数字政通与九章云极达成战略合作】据数字政通消息，11月25日，2026物理AI行业峰会暨九章云极智算生态大会在深圳举行，数字政通与九章云极签署AI算力产业协同战略合作协议。双方将围绕算力支持、生态合作、数据与场景协同、产业应用等方向开展深度合作。",
-      "url": "https://finance.eastmoney.com/a/202611293942453774.html",
-      "publishedAt": "2026-11-29T05:12:08.000Z",
+      "title": "李开复曝黄仁勋曾登门请教DeepSeek 以优化英伟达芯片",
+      "summary": "【李开复曝黄仁勋曾登门请教DeepSeek 以优化英伟达芯片】据界面新闻报道，近日，零一万物创始人李开复在一场播客对谈中透露，英伟达CEO黄仁勋曾亲自拜访DeepSeek团队，向年轻的中国工程师们请教相关技术问题。据李开复介绍，DeepSeek在介绍自家模型的一份技术报告里，专门有一部分内容是给芯片厂商提设计建议。在他",
+      "url": "https://finance.eastmoney.com/a/202611303942827520.html",
+      "publishedAt": "2026-11-30T07:36:41.000Z",
+      "source": "东方财富",
+      "tag": "vendor",
+      "tagLabel": "原厂",
+      "kind": "vendor"
+    },
+    {
+      "sourceName": "集微网",
+      "title": "底座易主？HBM 4的“战场”从存储车间移至逻辑代工厂",
+      "summary": "",
+      "url": "https://www.ijiwei.com/n/1146400",
+      "publishedAt": "2026-11-30T07:33:21.334Z",
+      "source": "集微网",
+      "timeApprox": true,
+      "tag": "chip",
+      "tagLabel": "芯片产业",
+      "kind": ""
+    },
+    {
+      "sourceName": "东方财富",
+      "title": "拟投2万亿日元扩产！封装基板龙头揖斐电大涨超9%",
+      "summary": "【拟投2万亿日元扩产！封装基板龙头揖斐电大涨超9%】当地时间周一，海外封装基板龙头揖斐电（Ibiden）股价涨超9%，实现日线级别的反弹“三连阳”。消息面上，公司推进新一轮工厂用地收购，进一步强化市场对其扩大AI半导体关键材料供应的预期。",
+      "url": "https://finance.eastmoney.com/a/202611303942823924.html",
+      "publishedAt": "2026-11-30T07:30:32.000Z",
       "source": "东方财富",
       "tag": "chip",
       "tagLabel": "芯片产业",
@@ -80,10 +92,10 @@
     },
     {
       "sourceName": "东方财富",
-      "title": "高交会意向成交金额突破1750亿元",
-      "summary": "【高交会意向成交金额突破1750亿元】11月28日，有着“中国科技第一展”之称的中国国际高新技术成果交易会在深圳闭幕。本届高交会促成570余项供需对接与投融资对接项目现场签约，意向成交金额突破1750亿元。",
-      "url": "https://finance.eastmoney.com/a/202611293942440916.html",
-      "publishedAt": "2026-11-29T03:24:16.000Z",
+      "title": "巨人网络等成立软件开发公司 含动漫游戏开发业务",
+      "summary": "【巨人网络等成立软件开发公司 含动漫游戏开发业务】企查查APP显示，近日，上海优记为你软件开发有限公司成立，法定代表人为刘逸凡，经营范围包含：数据处理和存储支持服务；网络与信息安全软件开发；人工智能基础软件开发；动漫游戏开发等。企查查股权穿透显示，该公司由巨人网络全资子公司上海巨人网络科技有限公司等共同持股。",
+      "url": "https://finance.eastmoney.com/a/202611303942820432.html",
+      "publishedAt": "2026-11-30T07:27:01.000Z",
       "source": "东方财富",
       "tag": "chip",
       "tagLabel": "芯片产业",
@@ -91,11 +103,35 @@
     },
     {
       "sourceName": "东方财富",
-      "title": "603228，加码投资高端PCB",
-      "summary": "【603228，加码投资高端PCB】11月27日晚间，景旺电子（603228）公告，公司拟投资26.80亿元，建设高阶mSAP精密线路板项目，主要面向800G、1.6T和3.2T光模块等应用市场，项目预计建设期为24个月。景旺电子表示，此次投资旨在顺应人工智能算力产业高速增长趋势，抢抓高端PCB市场发展机遇，持续扩充m",
-      "url": "https://finance.eastmoney.com/a/202611293942437090.html",
-      "publishedAt": "2026-11-29T02:28:40.000Z",
+      "title": "苹果对供应链掌控力全线削弱 三星电机首次拒绝MLCC降价要求",
+      "summary": "【苹果对供应链掌控力全线削弱 三星电机首次拒绝MLCC降价要求】内存成本的不断上涨迫使苹果在其他元件上寻求降低成本的办法，但最新的消息显示，苹果的一些尝试遭遇了挫折。",
+      "url": "https://finance.eastmoney.com/a/202611303942819323.html",
+      "publishedAt": "2026-11-30T07:20:16.000Z",
       "source": "东方财富",
+      "tag": "chip",
+      "tagLabel": "芯片产业",
+      "kind": ""
+    },
+    {
+      "sourceName": "集微网",
+      "title": "揭英伟达董事会闪电迎回黄仁勋内幕！特朗普施压、高层最后一刻才知情",
+      "summary": "",
+      "url": "https://www.ijiwei.com/n/1145593",
+      "publishedAt": "2026-11-30T07:19:21.334Z",
+      "source": "集微网",
+      "timeApprox": true,
+      "tag": "chip",
+      "tagLabel": "芯片产业",
+      "kind": ""
+    },
+    {
+      "sourceName": "集微网",
+      "title": "筑基“世界存储之都”，存算一体产业创新发展大会在光谷成功举办",
+      "summary": "",
+      "url": "https://www.ijiwei.com/n/1144261",
+      "publishedAt": "2026-11-30T07:12:21.334Z",
+      "source": "集微网",
+      "timeApprox": true,
       "tag": "chip",
       "tagLabel": "芯片产业",
       "kind": ""
@@ -107,7 +143,7 @@
       "title": "大联大(TWSE:3702) 10月营收创历年同期新高达新台币1,493亿元，年增79%",
       "summary": "大联大控股旗下世平集团、品佳集团、诠鼎集团、友尚集团等亚太区元器件分销领先品牌，专注提供热点解决方案，包括计算机及外围、手机与通讯、消费电子、车用电子、工业电子与一般应用六大产业，协助客户抢得市场先机。",
       "url": "https://www.wpgholdings.com/news/detail/zhcn/revenue/26070",
-      "publishedAt": "2026-11-29T06:54:14.087Z",
+      "publishedAt": "2026-11-30T07:40:21.334Z",
       "source": "大联大",
       "timeApprox": true,
       "tag": "agent",
@@ -115,12 +151,13 @@
       "kind": "distributor"
     },
     {
-      "sourceName": "东方财富",
-      "title": "SK海力士员工前三季度人均绩效奖金计提5.02亿韩元，全年预计可达7.85亿韩元",
-      "summary": "【SK海力士员工前三季度人均绩效奖金计提5.02亿韩元，全年预计可达7.85亿韩元】11月29日消息，据报道，SK海力士员工今年第三季度人均计提绩效奖金约2.3亿韩元，前三季度累计达到5.02亿韩元。若公司全年营业利润达到证券机构预测的水平，员工全年人均绩效奖金预计约为7.85亿韩元。",
-      "url": "https://finance.eastmoney.com/a/202611293942455643.html",
-      "publishedAt": "2026-11-29T05:34:38.000Z",
-      "source": "东方财富",
+      "sourceName": "集微网",
+      "title": "利润表登顶、产能表告急！ADI交出“创纪录”财报",
+      "summary": "其全年营收达151.79亿美元。",
+      "url": "https://www.ijiwei.com/n/1147792",
+      "publishedAt": "2026-11-30T07:40:21.334Z",
+      "source": "集微网",
+      "timeApprox": true,
       "tag": "vendor",
       "tagLabel": "原厂",
       "kind": "vendor"
@@ -130,31 +167,54 @@
       "title": "量产爬坡期，芯片分销商正在变成机器人厂商的“研发外援”",
       "summary": "大联大控股旗下世平集团、品佳集团、诠鼎集团、友尚集团等亚太区元器件分销领先品牌，专注提供热点解决方案，包括计算机及外围、手机与通讯、消费电子、车用电子、工业电子与一般应用六大产业，协助客户抢得市场先机。",
       "url": "https://www.wpgholdings.com/news/detail/zhcn/operation/26065",
-      "publishedAt": "2026-11-27T06:54:14.087Z",
+      "publishedAt": "2026-11-28T07:40:21.334Z",
       "source": "大联大",
       "timeApprox": true,
       "tag": "agent",
       "tagLabel": "代理商",
       "kind": "distributor"
+    },
+    {
+      "sourceName": "东方财富",
+      "title": "李开复曝黄仁勋曾登门请教DeepSeek 以优化英伟达芯片",
+      "summary": "【李开复曝黄仁勋曾登门请教DeepSeek 以优化英伟达芯片】据界面新闻报道，近日，零一万物创始人李开复在一场播客对谈中透露，英伟达CEO黄仁勋曾亲自拜访DeepSeek团队，向年轻的中国工程师们请教相关技术问题。据李开复介绍，DeepSeek在介绍自家模型的一份技术报告里，专门有一部分内容是给芯片厂商提设计建议。在他",
+      "url": "https://finance.eastmoney.com/a/202611303942827520.html",
+      "publishedAt": "2026-11-30T07:36:41.000Z",
+      "source": "东方财富",
+      "tag": "vendor",
+      "tagLabel": "原厂",
+      "kind": "vendor"
     },
     {
       "sourceName": "大联大",
       "title": "大联大(TWSE:3702) 9月及第三季营收双创历史新高，9月营收首破2,000亿元达2,195.9亿元，第三季营收首破5,000亿元超越财测高标达5,079.3亿元",
       "summary": "大联大控股旗下世平集团、品佳集团、诠鼎集团、友尚集团等亚太区元器件分销领先品牌，专注提供热点解决方案，包括计算机及外围、手机与通讯、消费电子、车用电子、工业电子与一般应用六大产业，协助客户抢得市场先机。",
       "url": "https://www.wpgholdings.com/news/detail/zhcn/revenue/26061",
-      "publishedAt": "2026-11-26T06:54:14.087Z",
+      "publishedAt": "2026-11-27T07:40:21.334Z",
       "source": "大联大",
       "timeApprox": true,
       "tag": "agent",
       "tagLabel": "代理商",
       "kind": "distributor"
+    },
+    {
+      "sourceName": "集微网",
+      "title": "英伟达财报观察：黄仁勋离场后的首份答卷，业绩超预期与双重悬念",
+      "summary": "英伟达2027财年三季度营收1158亿美元，同比增长103%，超市场预期；数据中心营收1076亿美元，同比增长110%。公司上调2028财年营收增速预期至75%，云业务积压订单达2.5万亿美元。这是黄仁勋辞职后首份财报，董事会明确不安排其复职，人们广泛关注，临时的管理团队能不能给出一条让市场信服的AI增长曲线。",
+      "url": "https://www.ijiwei.com/n/1142405",
+      "publishedAt": "2026-11-30T06:51:21.334Z",
+      "source": "集微网",
+      "timeApprox": true,
+      "tag": "vendor",
+      "tagLabel": "原厂",
+      "kind": "vendor"
     },
     {
       "sourceName": "大联大",
       "title": "大联大人形机器人布局曝光，行业商机或不在整机？",
       "summary": "大联大控股旗下世平集团、品佳集团、诠鼎集团、友尚集团等亚太区元器件分销领先品牌，专注提供热点解决方案，包括计算机及外围、手机与通讯、消费电子、车用电子、工业电子与一般应用六大产业，协助客户抢得市场先机。",
       "url": "https://www.wpgholdings.com/news/detail/zhcn/operation/26058",
-      "publishedAt": "2026-11-25T06:54:14.087Z",
+      "publishedAt": "2026-11-26T07:40:21.334Z",
       "source": "大联大",
       "timeApprox": true,
       "tag": "agent",
@@ -162,16 +222,39 @@
       "kind": "distributor"
     },
     {
+      "sourceName": "东方财富",
+      "title": "紫光展锐：完成6G推进组2026年度多项技术试验",
+      "summary": "【紫光展锐：完成6G推进组2026年度多项技术试验】日前，紫光展锐在2026年6G发展大会上介绍，公司已推出Pilot 6G终端原型平台，积极参与IMT-2030（6G）推进组技术方案试验并完成2026年多项6G技术试验，开展6G沉浸式通信跨厂商互操作验证、无线AI关键技术原型样机测试、低轨卫星通信在轨业务测试、星间切",
+      "url": "https://finance.eastmoney.com/a/202611303942823723.html",
+      "publishedAt": "2026-11-30T07:31:28.000Z",
+      "source": "东方财富",
+      "tag": "vendor",
+      "tagLabel": "原厂",
+      "kind": "vendor"
+    },
+    {
       "sourceName": "大联大",
       "title": "大联大荣获“2026年度硬核芯生态先锋奖”，以数智引擎驱动中国芯高质量发展！",
-      "summary": "大联大,WPG,奖项,荣誉,芯师爷,硬核芯",
+      "summary": "",
       "url": "https://www.wpgholdings.com/news/detail/zhcn/operation/26053",
-      "publishedAt": "2026-11-24T06:54:14.087Z",
+      "publishedAt": "2026-11-25T07:40:21.334Z",
       "source": "大联大",
       "timeApprox": true,
       "tag": "agent",
       "tagLabel": "代理商",
       "kind": "distributor"
+    },
+    {
+      "sourceName": "集微网",
+      "title": "产业观察：4.87亿补上关键“拼图”，纳芯微再度出手并购",
+      "summary": "",
+      "url": "https://www.ijiwei.com/n/1141700",
+      "publishedAt": "2026-11-30T06:44:21.334Z",
+      "source": "集微网",
+      "timeApprox": true,
+      "tag": "vendor",
+      "tagLabel": "原厂",
+      "kind": "vendor"
     }
   ]
 }
