@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-02T21:09:54.184Z",
-  "generatedAtBeijing": "2026-12-03T05:09:54.184+08:00",
+  "generatedAt": "2026-12-04T00:45:31.469Z",
+  "generatedAtBeijing": "2026-12-04T08:45:31.469+08:00",
   "sources": [
     {
       "name": "国际电子商情",
@@ -11,8 +11,9 @@
     },
     {
       "name": "集微网",
-      "ok": true,
-      "count": 24
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed"
     },
     {
       "name": "电子工程专辑",
@@ -45,70 +46,11 @@
   ],
   "chip": [
     {
-      "sourceName": "集微网",
-      "title": "光模块放量、AI PCB扩产，东山精密前三季度净利润同比增长332%",
-      "summary": "",
-      "url": "https://www.ijiwei.com/n/1149402",
-      "publishedAt": "2026-12-02T21:09:54.184Z",
-      "source": "集微网",
-      "timeApprox": true,
-      "tag": "chip",
-      "tagLabel": "芯片产业",
-      "kind": ""
-    },
-    {
-      "sourceName": "集微网",
-      "title": "PCB警报再响！明年材料缺口约20%，部分设备交期超30个月",
-      "summary": "",
-      "url": "https://www.ijiwei.com/n/1148868",
-      "publishedAt": "2026-12-02T21:02:54.184Z",
-      "source": "集微网",
-      "timeApprox": true,
-      "tag": "chip",
-      "tagLabel": "芯片产业",
-      "kind": ""
-    },
-    {
-      "sourceName": "集微网",
-      "title": "利润表登顶、产能表告急！ADI交出“创纪录”财报",
-      "summary": "其全年营收达151.79亿美元。",
-      "url": "https://www.ijiwei.com/n/1147792",
-      "publishedAt": "2026-12-02T20:55:54.184Z",
-      "source": "集微网",
-      "timeApprox": true,
-      "tag": "vendor",
-      "tagLabel": "原厂",
-      "kind": "vendor"
-    },
-    {
-      "sourceName": "集微网",
-      "title": "底座易主？HBM 4的“战场”从存储车间移至逻辑代工厂",
-      "summary": "",
-      "url": "https://www.ijiwei.com/n/1146400",
-      "publishedAt": "2026-12-02T20:48:54.184Z",
-      "source": "集微网",
-      "timeApprox": true,
-      "tag": "chip",
-      "tagLabel": "芯片产业",
-      "kind": ""
-    },
-    {
       "sourceName": "东方财富",
-      "title": "沃伦就英伟达财务报告变化一事质询该公司",
-      "summary": "沃伦就英伟达财务报告变化一事质询该公司。",
-      "url": "https://finance.eastmoney.com/a/202612033945828783.html",
-      "publishedAt": "2026-12-02T20:46:51.000Z",
-      "source": "东方财富",
-      "tag": "chip",
-      "tagLabel": "芯片产业",
-      "kind": ""
-    },
-    {
-      "sourceName": "东方财富",
-      "title": "黄仁勋现身英伟达GTC大会 呼吁加快AI技术发展",
-      "summary": "【黄仁勋现身英伟达GTC大会 呼吁加快AI技术发展】黄仁勋当地时间周三(12月2日)意外现身英伟达在美国华盛顿举行的GTC开发者大会。黄仁勋强调，AI技术需要加快发展，同时必须重视安全问题，并与政府开展合作，确保技术进步能够惠及更广泛的人群。此外，黄仁勋在讨论中再次强调开放AI模型的重要性，并提出，加快AI技术开发有助",
-      "url": "https://finance.eastmoney.com/a/202612033945824081.html",
-      "publishedAt": "2026-12-02T19:28:58.000Z",
+      "title": "兆易创新GD32H727系列正式发布",
+      "summary": "【兆易创新GD32H727系列正式发布】12月4日，兆易创新再度扩容GD32H7高性能MCU家族，推出GD32H727高算力版本，面向机器人关节、高负载多轴运动控制、复杂电机算法、新兴消费等应用场景，提供算力升级的高性能MCU芯片方案。",
+      "url": "https://finance.eastmoney.com/a/202612043947232643.html",
+      "publishedAt": "2026-12-04T00:36:00.000Z",
       "source": "东方财富",
       "tag": "vendor",
       "tagLabel": "原厂",
@@ -116,10 +58,10 @@
     },
     {
       "sourceName": "东方财富",
-      "title": "META接近与Crux AI达成数十亿美元芯片租赁协议 同时接近与谷歌云敲定算力协议",
-      "summary": "META接近与Crux AI达成数十亿美元芯片租赁协议，同时接近与谷歌云敲定算力协议。",
-      "url": "https://finance.eastmoney.com/a/202612033945823627.html",
-      "publishedAt": "2026-12-02T19:08:14.000Z",
+      "title": "黄仁勋被指双标",
+      "summary": "【黄仁勋被指双标】美国芯片巨头英伟达公司首席执行官黄仁勋12月3日上午出席国会参议院银行委员会举行的公开听证会，就维护美国在人工智能领域的优势和遵守芯片出口管制等话题接受质询。",
+      "url": "https://finance.eastmoney.com/a/202612043947229764.html",
+      "publishedAt": "2026-12-04T00:30:31.000Z",
       "source": "东方财富",
       "tag": "chip",
       "tagLabel": "芯片产业",
@@ -127,14 +69,69 @@
     },
     {
       "sourceName": "东方财富",
-      "title": "黄仁勋意外现身英伟达GTC大会！自嘲“消失”两周 呼吁加快AI技术发展",
-      "summary": "【黄仁勋意外现身英伟达GTC大会！自嘲“消失”两周 呼吁加快AI技术发展】当地时间周三(12月2日)，黄仁勋意外现身英伟达在美国华盛顿举行的GTC开发者大会。这是他在经历辞职、复职风波后，首次重新出现在英伟达大型开发者活动的现场。",
-      "url": "https://finance.eastmoney.com/a/202612033945817955.html",
-      "publishedAt": "2026-12-02T17:48:37.000Z",
+      "title": "韩国KOSPI指数开盘上涨1.83%",
+      "summary": "【韩国KOSPI指数开盘上涨1.83%】韩国KOSPI指数开盘上涨1.83%，报5619.51点。SK海力士涨3.44%，三星电子涨2.74%。日经225指数高开0.09%，报61662.66点。",
+      "url": "https://finance.eastmoney.com/a/202612043947184717.html",
+      "publishedAt": "2026-12-04T00:00:49.000Z",
       "source": "东方财富",
-      "tag": "vendor",
-      "tagLabel": "原厂",
-      "kind": "vendor"
+      "tag": "chip",
+      "tagLabel": "芯片产业",
+      "kind": ""
+    },
+    {
+      "sourceName": "东方财富",
+      "title": "英伟达据悉向部分员工发放一次性股票奖励",
+      "summary": "【英伟达据悉向部分员工发放一次性股票奖励】据报道，知情人士透露，在股价大幅下跌后，英伟达向部分员工发放一次性股票奖励，归属期仅为两年，明显短于此类激励计划的通常期限。多位知情人士透露，公司正在向部分员工发放特别限制性股票单位(RSU)，员工在满足特定条件并完成归属期后即可获得公司股票。其中一位知情人士表示，此前英伟达已",
+      "url": "https://finance.eastmoney.com/a/202612043947158967.html",
+      "publishedAt": "2026-12-03T23:55:06.000Z",
+      "source": "东方财富",
+      "tag": "chip",
+      "tagLabel": "芯片产业",
+      "kind": ""
+    },
+    {
+      "sourceName": "东方财富",
+      "title": "特斯拉与英特尔据报洽谈AI芯片制造合作 Terafab还曾接触台积电和ASML",
+      "summary": "【特斯拉与英特尔据报洽谈AI芯片制造合作 Terafab还曾接触台积电和ASML】12月4日，据报道，特斯拉近期与英特尔就利用其晶圆代工业务生产特斯拉AI芯片进行接洽。特斯拉Terafab团队已开始获取英特尔最新一代14A制程技术资料，英特尔员工还协助评估Terafab的设备选型，并共同探索重新设计芯片制造流程的方案。",
+      "url": "https://finance.eastmoney.com/a/202612043947032755.html",
+      "publishedAt": "2026-12-03T23:36:53.000Z",
+      "source": "东方财富",
+      "tag": "chip",
+      "tagLabel": "芯片产业",
+      "kind": ""
+    },
+    {
+      "sourceName": "东方财富",
+      "title": "建筑央企抢滩“六张网”：水网、电网、算力网订单增长",
+      "summary": "【建筑央企抢滩“六张网”：水网、电网、算力网订单增长】“十五五”开局之年，水网、新型电网、算力网、新一代通信网、城市地下管网、物流网——“六张网”建设正由顶层部署转入全面实施。据国家发展改革委初步估算，今年仅“六张网”及相关重点领域建设的投资规模就超过7万亿元。",
+      "url": "https://finance.eastmoney.com/a/202612043947006545.html",
+      "publishedAt": "2026-12-03T23:26:31.000Z",
+      "source": "东方财富",
+      "tag": "chip",
+      "tagLabel": "芯片产业",
+      "kind": ""
+    },
+    {
+      "sourceName": "东方财富",
+      "title": "英伟达据报向部分员工发放一次性股票奖励 归属期缩短至两年",
+      "summary": "【英伟达据报向部分员工发放一次性股票奖励 归属期缩短至两年】12月4日，据报道，英伟达正向部分员工发放一次性限制性股票奖励，员工满足相关条件后可获得公司股票，归属期为两年，明显短于科技行业常见的四年。此举旨在股价大幅下跌后稳定员工队伍，降低人才流失风险。此外，英伟达此前已承诺提前发放另一项员工股权奖励，将原定于2027",
+      "url": "https://finance.eastmoney.com/a/202612043947002868.html",
+      "publishedAt": "2026-12-03T23:12:38.000Z",
+      "source": "东方财富",
+      "tag": "chip",
+      "tagLabel": "芯片产业",
+      "kind": ""
+    },
+    {
+      "sourceName": "东方财富",
+      "title": "三星电子、SK海力士韩国Nextrade盘前交易中分别涨3%和4.3%",
+      "summary": "【三星电子、SK海力士韩国Nextrade盘前交易中分别涨3%和4.3%】三星电子、SK海力士韩国Nextrade盘前交易中分别涨3%和4.3%。",
+      "url": "https://finance.eastmoney.com/a/202612043947000052.html",
+      "publishedAt": "2026-12-03T23:06:45.000Z",
+      "source": "东方财富",
+      "tag": "chip",
+      "tagLabel": "芯片产业",
+      "kind": ""
     }
   ],
   "agent": [
@@ -143,7 +140,7 @@
       "title": "大联大(TWSE:3702) 10月营收创历年同期新高达新台币1,493亿元，年增79%",
       "summary": "大联大控股旗下世平集团、品佳集团、诠鼎集团、友尚集团等亚太区元器件分销领先品牌，专注提供热点解决方案，包括计算机及外围、手机与通讯、消费电子、车用电子、工业电子与一般应用六大产业，协助客户抢得市场先机。",
       "url": "https://www.wpgholdings.com/news/detail/zhcn/revenue/26070",
-      "publishedAt": "2026-12-02T21:09:54.184Z",
+      "publishedAt": "2026-12-04T00:45:31.469Z",
       "source": "大联大",
       "timeApprox": true,
       "tag": "agent",
@@ -151,13 +148,12 @@
       "kind": "distributor"
     },
     {
-      "sourceName": "集微网",
-      "title": "利润表登顶、产能表告急！ADI交出“创纪录”财报",
-      "summary": "其全年营收达151.79亿美元。",
-      "url": "https://www.ijiwei.com/n/1147792",
-      "publishedAt": "2026-12-02T20:55:54.184Z",
-      "source": "集微网",
-      "timeApprox": true,
+      "sourceName": "东方财富",
+      "title": "兆易创新GD32H727系列正式发布",
+      "summary": "【兆易创新GD32H727系列正式发布】12月4日，兆易创新再度扩容GD32H7高性能MCU家族，推出GD32H727高算力版本，面向机器人关节、高负载多轴运动控制、复杂电机算法、新兴消费等应用场景，提供算力升级的高性能MCU芯片方案。",
+      "url": "https://finance.eastmoney.com/a/202612043947232643.html",
+      "publishedAt": "2026-12-04T00:36:00.000Z",
+      "source": "东方财富",
       "tag": "vendor",
       "tagLabel": "原厂",
       "kind": "vendor"
@@ -167,7 +163,7 @@
       "title": "量产爬坡期，芯片分销商正在变成机器人厂商的“研发外援”",
       "summary": "大联大控股旗下世平集团、品佳集团、诠鼎集团、友尚集团等亚太区元器件分销领先品牌，专注提供热点解决方案，包括计算机及外围、手机与通讯、消费电子、车用电子、工业电子与一般应用六大产业，协助客户抢得市场先机。",
       "url": "https://www.wpgholdings.com/news/detail/zhcn/operation/26065",
-      "publishedAt": "2026-11-30T21:09:54.184Z",
+      "publishedAt": "2026-12-02T00:45:31.469Z",
       "source": "大联大",
       "timeApprox": true,
       "tag": "agent",
@@ -176,10 +172,10 @@
     },
     {
       "sourceName": "东方财富",
-      "title": "黄仁勋现身英伟达GTC大会 呼吁加快AI技术发展",
-      "summary": "【黄仁勋现身英伟达GTC大会 呼吁加快AI技术发展】黄仁勋当地时间周三(12月2日)意外现身英伟达在美国华盛顿举行的GTC开发者大会。黄仁勋强调，AI技术需要加快发展，同时必须重视安全问题，并与政府开展合作，确保技术进步能够惠及更广泛的人群。此外，黄仁勋在讨论中再次强调开放AI模型的重要性，并提出，加快AI技术开发有助",
-      "url": "https://finance.eastmoney.com/a/202612033945824081.html",
-      "publishedAt": "2026-12-02T19:28:58.000Z",
+      "title": "国金证券：端侧AI厚积薄发 2027年有望迎来新产品导入及量产",
+      "summary": "【国金证券：端侧AI厚积薄发 2027年有望迎来新产品导入及量产】国金证券研报表示，PCB产业链涨价已从上游材料（玻纤布盈利历史高位、CCL利润率超历史高位）传导至PCB端，2026年三季度是PCB第一个加速季度；技术迭代叙事强化—英伟达Rubin托盘内线束被PCB板取代、正交背板应用、CoWoP封装使载板价值向PCB",
+      "url": "https://finance.eastmoney.com/a/202612043947229251.html",
+      "publishedAt": "2026-12-04T00:26:37.000Z",
       "source": "东方财富",
       "tag": "vendor",
       "tagLabel": "原厂",
@@ -190,7 +186,7 @@
       "title": "大联大(TWSE:3702) 9月及第三季营收双创历史新高，9月营收首破2,000亿元达2,195.9亿元，第三季营收首破5,000亿元超越财测高标达5,079.3亿元",
       "summary": "大联大控股旗下世平集团、品佳集团、诠鼎集团、友尚集团等亚太区元器件分销领先品牌，专注提供热点解决方案，包括计算机及外围、手机与通讯、消费电子、车用电子、工业电子与一般应用六大产业，协助客户抢得市场先机。",
       "url": "https://www.wpgholdings.com/news/detail/zhcn/revenue/26061",
-      "publishedAt": "2026-11-29T21:09:54.184Z",
+      "publishedAt": "2026-12-01T00:45:31.469Z",
       "source": "大联大",
       "timeApprox": true,
       "tag": "agent",
@@ -198,13 +194,12 @@
       "kind": "distributor"
     },
     {
-      "sourceName": "集微网",
-      "title": "英伟达财报观察：黄仁勋离场后的首份答卷，业绩超预期与双重悬念",
-      "summary": "英伟达2027财年三季度营收1158亿美元，同比增长103%，超市场预期；数据中心营收1076亿美元，同比增长110%。公司上调2028财年营收增速预期至75%，云业务积压订单达2.5万亿美元。这是黄仁勋辞职后首份财报，董事会明确不安排其复职，人们广泛关注，临时的管理团队能不能给出一条让市场信服的AI增长曲线。",
-      "url": "https://www.ijiwei.com/n/1142405",
-      "publishedAt": "2026-12-02T20:06:54.184Z",
-      "source": "集微网",
-      "timeApprox": true,
+      "sourceName": "东方财富",
+      "title": "国金证券：端侧AI处于厚积薄发蓄势期",
+      "summary": "【国金证券：端侧AI处于厚积薄发蓄势期】国金证券研报称，PCB产业链涨价已从上游材料（玻纤布盈利历史高位、CCL利润率超历史高位）传导至PCB端，2026年三季度是PCB第一个加速季度；技术迭代叙事强化—英伟达Rubin托盘内线束被PCB板取代、正交背板应用、CoWoP封装使载板价值向PCB转移，系统带宽扩容与柜内集成",
+      "url": "https://finance.eastmoney.com/a/202612043947199413.html",
+      "publishedAt": "2026-12-04T00:06:00.000Z",
+      "source": "东方财富",
       "tag": "vendor",
       "tagLabel": "原厂",
       "kind": "vendor"
@@ -214,47 +209,24 @@
       "title": "大联大人形机器人布局曝光，行业商机或不在整机？",
       "summary": "大联大控股旗下世平集团、品佳集团、诠鼎集团、友尚集团等亚太区元器件分销领先品牌，专注提供热点解决方案，包括计算机及外围、手机与通讯、消费电子、车用电子、工业电子与一般应用六大产业，协助客户抢得市场先机。",
       "url": "https://www.wpgholdings.com/news/detail/zhcn/operation/26058",
-      "publishedAt": "2026-11-28T21:09:54.184Z",
+      "publishedAt": "2026-11-30T00:45:31.469Z",
       "source": "大联大",
       "timeApprox": true,
       "tag": "agent",
       "tagLabel": "代理商",
       "kind": "distributor"
-    },
-    {
-      "sourceName": "东方财富",
-      "title": "黄仁勋意外现身英伟达GTC大会！自嘲“消失”两周 呼吁加快AI技术发展",
-      "summary": "【黄仁勋意外现身英伟达GTC大会！自嘲“消失”两周 呼吁加快AI技术发展】当地时间周三(12月2日)，黄仁勋意外现身英伟达在美国华盛顿举行的GTC开发者大会。这是他在经历辞职、复职风波后，首次重新出现在英伟达大型开发者活动的现场。",
-      "url": "https://finance.eastmoney.com/a/202612033945817955.html",
-      "publishedAt": "2026-12-02T17:48:37.000Z",
-      "source": "东方财富",
-      "tag": "vendor",
-      "tagLabel": "原厂",
-      "kind": "vendor"
     },
     {
       "sourceName": "大联大",
       "title": "大联大荣获“2026年度硬核芯生态先锋奖”，以数智引擎驱动中国芯高质量发展！",
-      "summary": "",
+      "summary": "大联大,WPG,奖项,荣誉,芯师爷,硬核芯",
       "url": "https://www.wpgholdings.com/news/detail/zhcn/operation/26053",
-      "publishedAt": "2026-11-27T21:09:54.184Z",
+      "publishedAt": "2026-11-29T00:45:31.469Z",
       "source": "大联大",
       "timeApprox": true,
       "tag": "agent",
       "tagLabel": "代理商",
       "kind": "distributor"
-    },
-    {
-      "sourceName": "集微网",
-      "title": "产业观察：4.87亿补上关键“拼图”，纳芯微再度出手并购",
-      "summary": "",
-      "url": "https://www.ijiwei.com/n/1141700",
-      "publishedAt": "2026-12-02T19:59:54.184Z",
-      "source": "集微网",
-      "timeApprox": true,
-      "tag": "vendor",
-      "tagLabel": "原厂",
-      "kind": "vendor"
     }
   ]
 }
